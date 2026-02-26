@@ -155,3 +155,86 @@ h2 {
     rgba(10, 10, 25, 0.6)
   );
 }
+/* App.css */
+
+/* Project container - grid layout */
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));  /* Adjust for a little larger card size */
+  gap: 20px; /* Space between the cards */
+  padding: 20px;
+}
+
+/* Each project card - now inside a blue square container */
+.project-card {
+  background-color: #1e2a47;  /* Dark blue background */
+  color: white;  /* White text */
+  border: 2px solid #00bcd4;  /* Blue border */
+  border-radius: 10px;
+  padding: 20px;
+  height: 300px;  /* Make sure the cards are square */
+  display: flex;
+  flex-direction: column;  /* Stack content vertically */
+  justify-content: center;  /* Center the content vertically */
+  align-items: center;  /* Center the content horizontally */
+  text-align: center;  /* Center text */
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-card:hover {
+  transform: scale(1.05);  /* Slight zoom effect on hover */
+}
+
+/* Card heading style */
+.project-card h3 {
+  font-size: 1.4em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Card description */
+.project-card p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #b0c4de;  /* Lighter blue-gray text */
+}
+
+/* App.css */
+
+/* Icons container (buttons) */
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;  /* Adjust the gap between buttons */
+}
+
+/* Button styles */
+button {
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Live View button */
+.live-view-btn {
+  background-color: #00bcd4;  /* Blue color for Live View */
+  color: white;
+}
+
+.live-view-btn:hover {
+  background-color: #007c8a;  /* Darker blue on hover */
+}
+
+/* GitHub button */
+.github-btn {
+  background-color: #333;  /* Darker button for GitHub */
+  color: white;
+}
+
+.github-btn:hover {
+  background-color: #444;  /* Slightly lighter on hover */
+}
